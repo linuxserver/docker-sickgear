@@ -27,7 +27,7 @@ coreutils               9.7-r1            apk
 coreutils-env           9.7-r1            apk                      
 coreutils-fmt           9.7-r1            apk                      
 coreutils-sha512sum     9.7-r1            apk                      
-cryptography            50.0.2            python                   
+cryptography            51.0.0            python                   
 ct3                     3.4.0.post5       python                   
 curl                    8.14.1-r4         apk                      
 findutils               4.10.0-r0         apk                      
@@ -81,7 +81,7 @@ pycparser               3.12              python
 python3                 3.12.16-r0        apk                      
 python3-pyc             3.12.16-r0        apk                      
 python3-pycache-pyc0    3.12.16-r0        apk                      
-rapidfuzz               3.14.6            python                   
+rapidfuzz               3.14.7            python                   
 readline                8.2.13-r1         apk                      
 regex                   2026.11.30        python                   
 rtls                    2026.10.3         python                   
