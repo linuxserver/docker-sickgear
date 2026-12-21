@@ -80,7 +80,7 @@ pycparser               3.12              python
 python3                 3.12.16-r0        apk                      
 python3-pyc             3.12.16-r0        apk                      
 python3-pycache-pyc0    3.12.16-r0        apk                      
-rapidfuzz               3.14.7            python                   
+rapidfuzz               4.0.1             python                   
 readline                8.2.13-r1         apk                      
 regex                   2026.12.19        python                   
 rtls                    2026.10.3         python                   
